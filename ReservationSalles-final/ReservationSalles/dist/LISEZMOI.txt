@@ -1,0 +1,8 @@
+Dans ce dossier :
+  ReservationServer.jar / ReservationClient.jar / config.properties / schema.sql
+
+1. Copier le driver MySQL ici et le renommer : mysql-connector-j.jar
+2. Executer schema.sql dans MySQL (une seule fois)
+3. Si besoin, editer config.properties (mot de passe MySQL, port...) - SANS toucher au code
+4. Demarrer le serveur :  java -jar ReservationServer.jar   (ou run-server.bat / run-server.sh)
+5. Demarrer un ou plusieurs clients : java -jar ReservationClient.jar   (ou run-client.bat / run-client.sh)

@@ -1,0 +1,17 @@
+=== FICHIER DE CONFIGURATION ===
+Tous les parametres sont dans config.properties (jamais dans le code Java) :
+  db.url, db.user, db.password, server.host, server.port
+Valeurs par defaut : MySQL localhost:3306, user root, mot de passe VIDE, serveur localhost:5000
+-> Avec ces valeurs par defaut, rien a modifier (XAMPP/WAMP).
+-> Autre mot de passe MySQL : modifier uniquement la ligne db.password=... dans config.properties
+
+=== COMPTES DE TEST (application) ===
+ADMIN : admin@ecole.ma  /  admin123   (gere les salles + toutes les reservations)
+USER  : sara@ecole.ma   /  user123
+USER  : omar@ecole.ma   /  user123
+
+=== DEMARRAGE RAPIDE ===
+1. mysql-connector-j.jar (renomme) dans dist/ (et dans lib/ pour les sources)
+2. Executer sql/schema.sql dans MySQL
+3. dist/ : java -jar ReservationServer.jar
+4. dist/ : java -jar ReservationClient.jar
